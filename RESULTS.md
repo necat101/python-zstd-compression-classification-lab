@@ -12,22 +12,22 @@ Detailed per-method/per-case records: [`results_rows.csv`](results_rows.csv) / [
 
 | Method | Pass | Fail | Time ms |
 |---|---|---|---|
-| preserve_original_text_bytes_baseline | 48 | 0 | 0.33 |
-| zstd_availability_guard | 48 | 0 | 0.25 |
-| zstd_one_shot_size_baseline | 48 | 0 | 1.78 |
-| zstd_dictionary_similarity_demo | 48 | 0 | 5.20 |
-| zstd_incremental_state_caveat_demo | 48 | 0 | 2.13 |
-| zstd_flush_mode_caveat_demo | 48 | 0 | 0.23 |
-| gzip_one_shot_baseline | 48 | 0 | 4.87 |
-| zlib_one_shot_baseline | 48 | 0 | 1.55 |
-| bz2_one_shot_baseline | 48 | 0 | 8.06 |
-| lzma_one_shot_baseline | 48 | 0 | 146.34 |
-| naive_token_overlap_baseline | 48 | 0 | 3.97 |
-| length_normalized_score_demo | 48 | 0 | 3.39 |
-| unicode_normalization_policy_demo | 48 | 0 | 14.08 |
-| zstd_roundtrip_and_error_checker | 48 | 0 | 2.43 |
-| zstd_file_api_roundtrip_demo | 48 | 0 | 78.72 |
-| external_ml_truth_not_tested_marker | 48 | 0 | 0.19 |
+| preserve_original_text_bytes_baseline | 48 | 0 | 0.35 |
+| zstd_availability_guard | 48 | 0 | 0.30 |
+| zstd_one_shot_size_baseline | 48 | 0 | 3.01 |
+| zstd_dictionary_similarity_demo | 48 | 0 | 5.17 |
+| zstd_incremental_state_caveat_demo | 48 | 0 | 2.14 |
+| zstd_flush_mode_caveat_demo | 48 | 0 | 0.22 |
+| gzip_one_shot_baseline | 48 | 0 | 4.79 |
+| zlib_one_shot_baseline | 48 | 0 | 1.52 |
+| bz2_one_shot_baseline | 48 | 0 | 7.76 |
+| lzma_one_shot_baseline | 48 | 0 | 142.38 |
+| naive_token_overlap_baseline | 48 | 0 | 3.98 |
+| length_normalized_score_demo | 48 | 0 | 3.41 |
+| unicode_normalization_policy_demo | 48 | 0 | 14.10 |
+| zstd_roundtrip_and_error_checker | 48 | 0 | 2.46 |
+| zstd_file_api_roundtrip_demo | 48 | 0 | 83.75 |
+| external_ml_truth_not_tested_marker | 48 | 0 | 0.18 |
 
 ## Tag counts
 
@@ -89,7 +89,7 @@ Detailed per-method/per-case records: [`results_rows.csv`](results_rows.csv) / [
 - HN thread accessed: yes – https://news.ycombinator.com/item?id=46910624 (primary, sparse)
 - Related HN thread accessed: yes – https://news.ycombinator.com/item?id=27440093 (supporting context)
   - Evidence: [`hn_thread_evidence.md`](hn_thread_evidence.md)
-- tracemalloc current: 1547994 bytes, peak: 98155073 bytes
+- tracemalloc current: 1548165 bytes, peak: 98155073 bytes
 
 ## Correctness policy
 

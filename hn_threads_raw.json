@@ -1,31 +1,54 @@
-{
-  "by": "Lemaxoxo",
-  "descendants": 41,
-  "id": 27440093,
-  "kids": [
-    27444692,
-    27442433,
-    27441474,
-    27443885,
-    27443315,
-    27442689,
-    27443016,
-    27443507,
-    27443324,
-    27443103,
-    27446225,
-    27447466,
-    27444796,
-    27442924,
-    27441711,
-    27443450,
-    27442674,
-    27442122,
-    27442682
-  ],
-  "score": 105,
-  "time": 1623182907,
-  "title": "Text Classification by Data Compression",
-  "type": "story",
-  "url": "https://maxhalford.github.io/blog/text-classification-by-compression/"
-}
+[
+  {
+    "by": "Lemaxoxo",
+    "descendants": 1,
+    "id": 46910624,
+    "kids": [
+      46910625
+    ],
+    "score": 12,
+    "time": 1770368768,
+    "title": "Text classification with Python 3.14's ZSTD module",
+    "type": "story",
+    "url": "https://maxhalford.github.io/blog/text-classification-zstd/"
+  },
+  {
+    "by": "Lemaxoxo",
+    "id": 46910625,
+    "parent": 46910624,
+    "text": "Hello HN. 5 years ago I posted an article about text classification via data compression. I got helpful and educative comments in response. Now that Python have shipped zstd in 3.14, I thought it would be time to revisit this approach. The throughput figures are much better. This means you can do baseline machine learning with Python&#x27;s standard library!",
+    "time": 1770368768,
+    "type": "comment"
+  },
+  {
+    "by": "Lemaxoxo",
+    "descendants": 41,
+    "id": 27440093,
+    "kids": [
+      27444692,
+      27442433,
+      27441474,
+      27443885,
+      27443315,
+      27442689,
+      27443016,
+      27443507,
+      27443324,
+      27443103,
+      27446225,
+      27447466,
+      27444796,
+      27442924,
+      27441711,
+      27443450,
+      27442674,
+      27442122,
+      27442682
+    ],
+    "score": 105,
+    "time": 1623182907,
+    "title": "Text Classification by Data Compression",
+    "type": "story",
+    "url": "https://maxhalford.github.io/blog/text-classification-by-compression/"
+  }
+]

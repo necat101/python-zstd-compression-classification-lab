@@ -9,12 +9,8 @@ try:
     from compression import zstd
     ZSTD_AVAILABLE = True
 except ImportError:
-    try:
-        import zstd as zstd  # PyPI fallback – should NOT be used, fail if stdlib missing
-        ZSTD_AVAILABLE = False
-    except ImportError:
-        ZSTD_AVAILABLE = False
-        zstd = None
+    ZSTD_AVAILABLE = False
+    zstd = None
 
 import zlib, gzip, bz2
 try:
